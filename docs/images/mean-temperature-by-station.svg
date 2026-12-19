@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" role="img" aria-labelledby="t8vad1m t8vad1md" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t8vad1m">Mean temperature by station</title>
+<desc id="t8vad1md">4 of 4 groups; largest shown is south at 10.95.</desc>
+<rect width="100%" height="100%" fill="#ffffff" rx="10"/>
+<text x="54" y="18" fill="#1d2433" font-size="13" font-weight="600">Mean temperature by station</text>
+<line x1="92.57" y1="30" x2="92.57" y2="300" stroke="#e3e6ee" stroke-width="1"/>
+<text x="92.57" y="314" fill="#6b7487" font-size="10" text-anchor="middle">-2</text>
+<line x1="181.71" y1="30" x2="181.71" y2="300" stroke="#e3e6ee" stroke-width="1"/>
+<text x="181.71" y="314" fill="#6b7487" font-size="10" text-anchor="middle">0</text>
+<line x1="270.86" y1="30" x2="270.86" y2="300" stroke="#e3e6ee" stroke-width="1"/>
+<text x="270.86" y="314" fill="#6b7487" font-size="10" text-anchor="middle">2</text>
+<line x1="360" y1="30" x2="360" y2="300" stroke="#e3e6ee" stroke-width="1"/>
+<text x="360" y="314" fill="#6b7487" font-size="10" text-anchor="middle">4</text>
+<line x1="449.14" y1="30" x2="449.14" y2="300" stroke="#e3e6ee" stroke-width="1"/>
+<text x="449.14" y="314" fill="#6b7487" font-size="10" text-anchor="middle">6</text>
+<line x1="538.29" y1="30" x2="538.29" y2="300" stroke="#e3e6ee" stroke-width="1"/>
+<text x="538.29" y="314" fill="#6b7487" font-size="10" text-anchor="middle">8</text>
+<line x1="627.43" y1="30" x2="627.43" y2="300" stroke="#e3e6ee" stroke-width="1"/>
+<text x="627.43" y="314" fill="#6b7487" font-size="10" text-anchor="middle">10</text>
+<text x="42" y="67.75" fill="#1d2433" font-size="11" text-anchor="end">south</text>
+<rect x="181.71" y="38.1" width="488.02" height="51.3" fill="#2f6fdf"><title>south: 10.95</title></rect>
+<text x="673.74" y="67.75" fill="#6b7487" font-size="10">10.95</text>
+<text x="42" y="135.25" fill="#1d2433" font-size="11" text-anchor="end">east</text>
+<rect x="181.71" y="105.6" width="312.56" height="51.3" fill="#cfd5e2"><title>east: 7.013</title></rect>
+<text x="498.27" y="135.25" fill="#6b7487" font-size="10">7.013</text>
+<text x="42" y="202.75" fill="#1d2433" font-size="11" text-anchor="end">north</text>
+<rect x="181.71" y="173.1" width="136.07" height="51.3" fill="#2f6fdf"><title>north: 3.053</title></rect>
+<text x="321.79" y="202.75" fill="#6b7487" font-size="10">3.053</text>
+<text x="42" y="270.25" fill="#1d2433" font-size="11" text-anchor="end">ridge</text>
+<rect x="89.79" y="240.6" width="91.92" height="51.3" fill="#cfd5e2"><title>ridge: -2.062</title></rect>
+<text x="185.71" y="270.25" fill="#6b7487" font-size="10">-2.062</text>
+<line x1="181.71" y1="30" x2="181.71" y2="300" stroke="#6b7487" stroke-width="1"/>
+<text x="377" y="330" fill="#1d2433" font-size="11" text-anchor="middle">mean of temperature</text>
+</svg>

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" role="img" aria-labelledby="t9q5y7y t9q5y7yd" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="t9q5y7y">Distribution of temperature</title>
+<desc id="t9q5y7yd">Histogram of temperature: 768 values in 30 bins from -9.24 to 18.22; 0 missing, 0 out of range.</desc>
+<rect width="100%" height="100%" fill="#ffffff" rx="10"/>
+<text x="54" y="18" fill="#1d2433" font-size="13" font-weight="600">Distribution of temperature</text>
+<line x1="54" y1="300" x2="706" y2="300" stroke="#e3e6ee" stroke-width="1"/>
+<text x="48" y="303" fill="#6b7487" font-size="10" text-anchor="end">0</text>
+<line x1="54" y1="210" x2="706" y2="210" stroke="#e3e6ee" stroke-width="1"/>
+<text x="48" y="213" fill="#6b7487" font-size="10" text-anchor="end">20</text>
+<line x1="54" y1="120" x2="706" y2="120" stroke="#e3e6ee" stroke-width="1"/>
+<text x="48" y="123" fill="#6b7487" font-size="10" text-anchor="end">40</text>
+<line x1="54" y1="30" x2="706" y2="30" stroke="#e3e6ee" stroke-width="1"/>
+<text x="48" y="33" fill="#6b7487" font-size="10" text-anchor="end">60</text>
+<text x="56" y="24" fill="#6b7487" font-size="10">count</text>
+<rect x="54.5" y="300" width="20.73" height="0" fill="#cfd5e2"><title>-9.24 to -8.325: 0 before brushing</title></rect>
+<rect x="54.5" y="300" width="20.73" height="0" fill="#2f6fdf"><title>-9.24 to -8.325: 0</title></rect>
+<rect x="76.23" y="300" width="20.73" height="0" fill="#cfd5e2"><title>-8.325 to -7.409: 0 before brushing</title></rect>
+<rect x="76.23" y="300" width="20.73" height="0" fill="#2f6fdf"><title>-8.325 to -7.409: 0</title></rect>
+<rect x="97.97" y="300" width="20.73" height="0" fill="#cfd5e2"><title>-7.409 to -6.494: 0 before brushing</title></rect>
+<rect x="97.97" y="300" width="20.73" height="0" fill="#2f6fdf"><title>-7.409 to -6.494: 0</title></rect>
+<rect x="119.7" y="300" width="20.73" height="0" fill="#cfd5e2"><title>-6.494 to -5.579: 0 before brushing</title></rect>
+<rect x="119.7" y="300" width="20.73" height="0" fill="#2f6fdf"><title>-6.494 to -5.579: 0</title></rect>
+<rect x="141.43" y="300" width="20.73" height="0" fill="#cfd5e2"><title>-5.579 to -4.663: 0 before brushing</title></rect>
+<rect x="141.43" y="300" width="20.73" height="0" fill="#2f6fdf"><title>-5.579 to -4.663: 0</title></rect>
+<rect x="163.17" y="250.5" width="20.73" height="49.5" fill="#cfd5e2"><title>-4.663 to -3.748: 11 before brushing</title></rect>
+<rect x="163.17" y="250.5" width="20.73" height="49.5" fill="#2f6fdf"><title>-4.663 to -3.748: 11</title></rect>
+<rect x="184.9" y="187.5" width="20.73" height="112.5" fill="#cfd5e2"><title>-3.748 to -2.833: 25 before brushing</title></rect>
+<rect x="184.9" y="187.5" width="20.73" height="112.5" fill="#2f6fdf"><title>-3.748 to -2.833: 25</title></rect>
+<rect x="206.63" y="156" width="20.73" height="144" fill="#cfd5e2"><title>-2.833 to -1.917: 32 before brushing</title></rect>
+<rect x="206.63" y="156" width="20.73" height="144" fill="#2f6fdf"><title>-2.833 to -1.917: 32</title></rect>
+<rect x="228.37" y="151.5" width="20.73" height="148.5" fill="#cfd5e2"><title>-1.917 to -1.002: 33 before brushing</title></rect>
+<rect x="228.37" y="151.5" width="20.73" height="148.5" fill="#2f6fdf"><title>-1.917 to -1.002: 33</title></rect>
+<rect x="250.1" y="201" width="20.73" height="99" fill="#cfd5e2"><title>-1.002 to -0.0867: 22 before brushing</title></rect>
+<rect x="250.1" y="201" width="20.73" height="99" fill="#2f6fdf"><title>-1.002 to -0.0867: 22</title></rect>
+<rect x="271.83" y="192" width="20.73" height="108" fill="#cfd5e2"><title>-0.0867 to 0.8287: 24 before brushing</title></rect>
+<rect x="271.83" y="192" width="20.73" height="108" fill="#2f6fdf"><title>-0.0867 to 0.8287: 24</title></rect>
+<rect x="293.57" y="223.5" width="20.73" height="76.5" fill="#cfd5e2"><title>0.8287 to 1.744: 17 before brushing</title></rect>
+<rect x="293.57" y="223.5" width="20.73" height="76.5" fill="#2f6fdf"><title>0.8287 to 1.744: 17</title></rect>
+<rect x="315.3" y="219" width="20.73" height="81" fill="#cfd5e2"><title>1.744 to 2.659: 18 before brushing</title></rect>
+<rect x="315.3" y="219" width="20.73" height="81" fill="#2f6fdf"><title>1.744 to 2.659: 18</title></rect>
+<rect x="337.03" y="210" width="20.73" height="90" fill="#cfd5e2"><title>2.659 to 3.575: 20 before brushing</title></rect>
+<rect x="337.03" y="210" width="20.73" height="90" fill="#2f6fdf"><title>2.659 to 3.575: 20</title></rect>
+<rect x="358.77" y="133.5" width="20.73" height="166.5" fill="#cfd5e2"><title>3.575 to 4.49: 37 before brushing</title></rect>
+<rect x="358.77" y="133.5" width="20.73" height="166.5" fill="#2f6fdf"><title>3.575 to 4.49: 37</title></rect>
+<rect x="380.5" y="97.5" width="20.73" height="202.5" fill="#cfd5e2"><title>4.49 to 5.405: 45 before brushing</title></rect>
+<rect x="380.5" y="97.5" width="20.73" height="202.5" fill="#2f6fdf"><title>4.49 to 5.405: 45</title></rect>
+<rect x="402.23" y="48" width="20.73" height="252" fill="#cfd5e2"><title>5.405 to 6.321: 56 before brushing</title></rect>
+<rect x="402.23" y="48" width="20.73" height="252" fill="#2f6fdf"><title>5.405 to 6.321: 56</title></rect>
+<rect x="423.97" y="30" width="20.73" height="270" fill="#cfd5e2"><title>6.321 to 7.236: 60 before brushing</title></rect>
+<rect x="423.97" y="30" width="20.73" height="270" fill="#2f6fdf"><title>6.321 to 7.236: 60</title></rect>
+<rect x="445.7" y="66" width="20.73" height="234" fill="#cfd5e2"><title>7.236 to 8.151: 52 before brushing</title></rect>
+<rect x="445.7" y="66" width="20.73" height="234" fill="#2f6fdf"><title>7.236 to 8.151: 52</title></rect>
+<rect x="467.43" y="97.5" width="20.73" height="202.5" fill="#cfd5e2"><title>8.151 to 9.067: 45 before brushing</title></rect>
+<rect x="467.43" y="97.5" width="20.73" height="202.5" fill="#2f6fdf"><title>8.151 to 9.067: 45</title></rect>
+<rect x="489.17" y="66" width="20.73" height="234" fill="#cfd5e2"><title>9.067 to 9.982: 52 before brushing</title></rect>
+<rect x="489.17" y="66" width="20.73" height="234" fill="#2f6fdf"><title>9.067 to 9.982: 52</title></rect>
+<rect x="510.9" y="165" width="20.73" height="135" fill="#cfd5e2"><title>9.982 to 10.9: 30 before brushing</title></rect>
+<rect x="510.9" y="165" width="20.73" height="135" fill="#2f6fdf"><title>9.982 to 10.9: 30</title></rect>
+<rect x="532.63" y="219" width="20.73" height="81" fill="#cfd5e2"><title>10.9 to 11.81: 18 before brushing</title></rect>
+<rect x="532.63" y="219" width="20.73" height="81" fill="#2f6fdf"><title>10.9 to 11.81: 18</title></rect>
+<rect x="554.37" y="228" width="20.73" height="72" fill="#cfd5e2"><title>11.81 to 12.73: 16 before brushing</title></rect>
+<rect x="554.37" y="228" width="20.73" height="72" fill="#2f6fdf"><title>11.81 to 12.73: 16</title></rect>
+<rect x="576.1" y="196.5" width="20.73" height="103.5" fill="#cfd5e2"><title>12.73 to 13.64: 23 before brushing</title></rect>
+<rect x="576.1" y="196.5" width="20.73" height="103.5" fill="#2f6fdf"><title>12.73 to 13.64: 23</title></rect>
+<rect x="597.83" y="210" width="20.73" height="90" fill="#cfd5e2"><title>13.64 to 14.56: 20 before brushing</title></rect>
+<rect x="597.83" y="210" width="20.73" height="90" fill="#2f6fdf"><title>13.64 to 14.56: 20</title></rect>
+<rect x="619.57" y="196.5" width="20.73" height="103.5" fill="#cfd5e2"><title>14.56 to 15.47: 23 before brushing</title></rect>
+<rect x="619.57" y="196.5" width="20.73" height="103.5" fill="#2f6fdf"><title>14.56 to 15.47: 23</title></rect>
+<rect x="641.3" y="156" width="20.73" height="144" fill="#cfd5e2"><title>15.47 to 16.39: 32 before brushing</title></rect>
+<rect x="641.3" y="156" width="20.73" height="144" fill="#2f6fdf"><title>15.47 to 16.39: 32</title></rect>
+<rect x="663.03" y="142.5" width="20.73" height="157.5" fill="#cfd5e2"><title>16.39 to 17.3: 35 before brushing</title></rect>
+<rect x="663.03" y="142.5" width="20.73" height="157.5" fill="#2f6fdf"><title>16.39 to 17.3: 35</title></rect>
+<rect x="684.77" y="201" width="20.73" height="99" fill="#cfd5e2"><title>17.3 to 18.22: 22 before brushing</title></rect>
+<rect x="684.77" y="201" width="20.73" height="99" fill="#2f6fdf"><title>17.3 to 18.22: 22</title></rect>
+<line x1="154.67" y1="300" x2="629.55" y2="300" stroke="#6b7487" stroke-width="1"/>
+<line x1="154.67" y1="300" x2="154.67" y2="304" stroke="#6b7487" stroke-width="1"/>
+<text x="154.67" y="316" fill="#6b7487" font-size="10" text-anchor="middle">-5</text>
+<line x1="273.39" y1="300" x2="273.39" y2="304" stroke="#6b7487" stroke-width="1"/>
+<text x="273.39" y="316" fill="#6b7487" font-size="10" text-anchor="middle">0</text>
+<line x1="392.11" y1="300" x2="392.11" y2="304" stroke="#6b7487" stroke-width="1"/>
+<text x="392.11" y="316" fill="#6b7487" font-size="10" text-anchor="middle">5</text>
+<line x1="510.83" y1="300" x2="510.83" y2="304" stroke="#6b7487" stroke-width="1"/>
+<text x="510.83" y="316" fill="#6b7487" font-size="10" text-anchor="middle">10</text>
+<line x1="629.55" y1="300" x2="629.55" y2="304" stroke="#6b7487" stroke-width="1"/>
+<text x="629.55" y="316" fill="#6b7487" font-size="10" text-anchor="middle">15</text>
+<text x="380" y="332" fill="#1d2433" font-size="11" text-anchor="middle">temperature</text>
+</svg>

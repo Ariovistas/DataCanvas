@@ -1,0 +1,30 @@
+{
+  "plan": "DataCanvas design plan 1.0",
+  "build": "1.0.0",
+  "note": "Status of each plan capability in this build. 'done' means working end to end with tests; 'partial' lists what is missing.",
+  "capabilities": {
+    "C01 Application shell and capabilities": "done (studio shell, bundled samples, URL state, light and dark themes)",
+    "C02 Local ingestion and immutable datasets": "partial (CSV with delimiter sniffing, strict parsing, quarantine, SHA-256; no Parquet)",
+    "C03 Schema and profiling": "done",
+    "C04 Typed formulas and query compiler": "done",
+    "C05 Relational transforms and joins": "done (derived columns, filters, grouped aggregates, one-to-one lookup joins with guards)",
+    "C06 Statistics and numerical semantics": "done",
+    "C07 Query orchestration and Arrow transport": "partial (serial queue, LRU cache, epochs, timeouts, restart; JSON rows instead of Arrow batches)",
+    "C08 Semantic visualization specification": "done (renderer-neutral scenes for 7 panel kinds)",
+    "C09 WebGL scatter and fallback": "done (WebGL2 with precision mapping, SVG fallback, binned grid above 20,000 marks)",
+    "C10 Line, bar, histogram and density plots": "done",
+    "C11 Linked selection and filter state": "done",
+    "C12 Virtualized table and inspection": "done",
+    "C13 Dashboard layout and editing": "done (grid editing, keyboard move and resize, undo and redo)",
+    "C14 Local persistence and revisions": "done (IndexedDB revisions, digest checks, stale-parent refusal; no quota UI)",
+    "C15 Reproducible export and archives": "partial (zip archives with replay, HTML report, SVG, CSV + manifest; no PNG)",
+    "C16 Accessibility and interaction design": "partial (chart text summaries, keyboard layout editing, labels, live status; no formal audit)",
+    "C17 Privacy, resource limits and recovery": "done (offline, CSP, input and query caps, engine restart)",
+    "C18 Distribution and operational diagnostics": "done (Docker image, query log, engine stats, benchmarks)"
+  },
+  "tests": {
+    "unit_and_integration": "npm test",
+    "browser_end_to_end": "npm run e2e",
+    "demo": "npm run demo"
+  }
+}

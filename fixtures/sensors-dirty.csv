@@ -1,0 +1,9 @@
+ts,station,temperature [°C],valid
+2026-02-01 00:00,north,1.5,true
+2026-02-01 01:00,north,1.25,true
+2026-02-01 02:00,north,n/a,false
+2026-02-01 03:00,north,0.75
+2026-02-01 04:00,north,0.5,true
+2026-02-31 05:00,north,0.25,true
+2026-02-01 06:00,north,0.5,true,extra
+2026-02-01 07:00,north,1.0,true

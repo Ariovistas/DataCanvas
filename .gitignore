@@ -1,0 +1,11 @@
+node_modules/
+dist/
+demo-output/
+coverage/
+*.log
+.DS_Store
+.env
+.env.*
+.probe*.mjs
+test-results/
+playwright-report/

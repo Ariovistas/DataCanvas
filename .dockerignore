@@ -1,0 +1,14 @@
+node_modules
+dist
+demo-output
+test-results
+playwright-report
+coverage
+.git
+.github
+docs
+e2e
+*.log
+.env
+.env.*
+.probe*.mjs

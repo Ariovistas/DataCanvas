@@ -1,0 +1,14 @@
+# docker compose up --build   then open http://127.0.0.1:8080
+services:
+  datacanvas:
+    build: .
+    image: datacanvas:1.0.0
+    ports:
+      - "127.0.0.1:8080:8080"
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    restart: unless-stopped

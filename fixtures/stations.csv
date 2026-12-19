@@ -1,0 +1,7 @@
+station,site,region,elevation [m],latitude,longitude,commissioned
+north,Pine Hollow,Highlands,820,47.512,11.204,2019-04-02
+south,Salt Flats,Lowlands,12,46.101,11.877,2018-09-17
+east,Mill Bridge,Valley,240,46.833,12.405,2020-06-30
+west,Lantern Bay,Coast,3,46.902,10.588,2021-03-11
+ridge,Eagle Ridge,Highlands,1640,47.244,11.731,2022-10-05
+summit,Old Summit,Highlands,2210,47.401,11.950,2023-07-21
